@@ -34,5 +34,5 @@
 ### `*input` 系列组件
 
 - [ ] 添加 `required` 属性
-- [ ] 在 `onChangeText` 中将 `name` 的值作为第二个参数传入
+- [x] 在 `onChangeText` 中将 `name` 的值作为第二个参数传入
 - [ ] value 设置默认值为 `''`
