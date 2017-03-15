@@ -1,3 +1,10 @@
+## 🔥
+
+### CardView
+
+- [ ] 安卓 Card 中元素点击非常困难
+- [ ] CardView 能否一次滚好几个？
+
 ## Bugfix
 
 - [ ] 修复多个 PlaceholderInput 切换输入时页面滚动错误的 bug
