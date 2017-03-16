@@ -5,6 +5,11 @@
 - [ ] 安卓 Card 中元素点击非常困难
 - [ ] CardView 能否一次滚好几个？
 
+### Dialog
+
+- [ ] Alert 组件更名为 Dialog，新增衍生组件：Alert 和 Confirm
+- [ ] 允许自定义外层样式
+
 ## Bugfix
 
 - [ ] 修复多个 PlaceholderInput 切换输入时页面滚动错误的 bug
@@ -15,7 +20,6 @@
 - [ ] HeaderedSheet 新增按钮禁用属性，类似 NavBar
 - [ ] ImgHolder 图片加载完成移除底图
 - [ ] Badge 添加小圆点样式
-- [ ] Alert 组件更名为 Dialog，新增衍生组件：Alert 和 Confirm
 
 ## 新增组件
 
