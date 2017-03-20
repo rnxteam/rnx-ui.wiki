@@ -1,5 +1,7 @@
 ## 🔥
 
+- [ ] 把 ToolTip 的 `pointerEvents` 加回来！！！
+
 ### CardView
 
 - [x] 安卓 Card 中元素点击非常困难
