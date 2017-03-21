@@ -9,10 +9,10 @@
 
 ### Dialog
 
-- [ ] Alert 组件更名为 Dialog，新增衍生组件：Alert 和 Confirm
-- [ ] 允许自定义外层样式
-- [ ] 允许自定义内容
-- [ ] Dialog Demo 图片更新
+- [x] Alert 组件更名为 Dialog，新增衍生组件：Alert 和 Confirm
+- [x] 允许自定义外层样式
+- [x] 允许自定义内容
+- [x] Dialog Demo 图片更新
 
 ## Bugfix
 
