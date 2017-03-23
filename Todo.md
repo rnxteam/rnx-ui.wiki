@@ -1,18 +1,11 @@
 ## 🔥
 
-- [ ] 把 ToolTip 的 `pointerEvents` 加回来！！！
-
 ### CardView
 
 - [x] 安卓 Card 中元素点击非常困难
-- [x] CardView 能否一次滚好几个？
-
-### Dialog
-
-- [x] Alert 组件更名为 Dialog，新增衍生组件：Alert 和 Confirm
-- [x] 允许自定义外层样式
-- [x] 允许自定义内容
-- [x] Dialog Demo 图片更新
+- [x] 能否一次滚好几个？
+- [ ] 🐞 超长滚动时回到第一个项然后刷新数据，滚动异常
+- [ ] ✨ scrollToCard -> scrollTo，并添加动画禁用参数
 
 ## Bugfix
 
