@@ -6,6 +6,7 @@
 - [x] 能否一次滚好几个？
 - [ ] 🐞 超长滚动时回到第一个项然后刷新数据，滚动异常
 - [ ] ✨ scrollToCard -> scrollTo，并添加动画禁用参数
+- [ ] ✨ NumericKeyboard 样式自定义
 
 ## Bugfix
 
