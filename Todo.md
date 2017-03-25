@@ -1,6 +1,6 @@
 ## 🔥
 
-- [ ] ✨ NumericKeyboard 样式自定义
+- [x] ✨ NumericKeyboard 样式自定义
 - [ ] ✨ Btn 滋瓷扩大热区
 
 ### CardView
@@ -39,12 +39,13 @@
 - [ ] 补全 Example
 - [ ] demo 图片缩小，并迁移至微博图床
 
-## 其他
-
-- [ ] 添加 test 执行脚本，检查 Example 下是否有对应示例
-
 ### `*input` 系列组件
 
 - [ ] 添加 `required` 属性
 - [x] 在 `onChangeText` 中将 `name` 的值作为第二个参数传入
 - [ ] value 设置默认值为 `''`
+
+## 其他
+
+- [ ] 添加 test 执行脚本，检查 Example 下是否有对应示例
+- [ ] 全新的 Button 组件
