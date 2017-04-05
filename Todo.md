@@ -1,11 +1,5 @@
 ## 🔥
 
-### CardView
-
-- [x] 🐞 超长滚动时回到第一个项然后刷新数据，滚动异常
-- [x] ✨ scrollToCard -> scrollTo，并添加动画禁用参数
-- [x] 滚动中 setState 有问题？
-
 ## Bugfix
 
 - [ ] 修复多个 PlaceholderInput 切换输入时页面滚动错误的 bug
@@ -19,7 +13,6 @@
 
 ## 新增组件
 
-- [ ] 文字走马灯组件（用于 title）
 - [ ] 图片查看组件
 
 ## 文档与 Demo
