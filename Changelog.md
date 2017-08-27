@@ -3,7 +3,7 @@
 ```
 {n1}.{n2}.{n3}
 
-n1：❤️ history-breaking changes
+n1：❤️ history-breaking changes(need to adapt)
 n2：💛 breaking changes(need to adapt)
 n3：💚 smooth changes(no need to adapt)
 ```
