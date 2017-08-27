@@ -1,4 +1,4 @@
-# rnx ui documents
+# rnx-ui documents
 
 - [[Home]]
 - [[Gallery]]
