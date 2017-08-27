@@ -3,9 +3,9 @@
 ```
 {n1}.{n2}.{n3}
 
-n1：❤️ 重大更新
-n2：💛 影响之前版本使用方式的更新（需要用户适配）
-n3：💚 不影响之前版本使用方式的更新（不需要用户适配）
+n1：❤️ history-breaking changes
+n2：💛 breaking changes(need to adapt)
+n3：💚 smooth changes(no need to adapt)
 ```
 
 ## 0.17.4
