@@ -6,3 +6,7 @@
 ## Components
 
 - [[ActionSheet]]
+
+## Translations
+
+- [[CN]]
