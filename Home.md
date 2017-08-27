@@ -30,7 +30,7 @@ function Demo(props) {
 
 ## Demo
 
-将项目克隆至本地后：
+After clone this repository to your local:
 
 ### 1. Install
 
@@ -52,21 +52,21 @@ react-native run-ios
 
 Name       | Description | State
 ---------- | ----------- | -----
-[ActionSheet](https://github.com/rnxteam/rnx-ui/tree/master/ActionSheet)     | 上拉按钮组 | ✅
-[AddAndSubtract](https://github.com/rnxteam/rnx-ui/tree/master/AddAndSubtract)      | 加减法动画组件 | ✅
-[Alert](https://github.com/rnxteam/rnx-ui/tree/master/Alert)      | 警告弹框 | ✅
-[All](https://github.com/rnxteam/rnx-ui/tree/master/All)      | 页面容器 | ✅
-[Badge](https://github.com/rnxteam/rnx-ui/tree/master/Badge)      | 角标 | ✅
-[Btn](https://github.com/rnxteam/rnx-ui/tree/master/Btn)        | 按钮 | ✅
-[CardView](https://github.com/rnxteam/rnx-ui/tree/master/CardView)        | 卡片视图 | ✅
-[Checkbox](https://github.com/rnxteam/rnx-ui/tree/master/Checkbox)  | 选择框 | 🖌
-[Confirm](https://github.com/rnxteam/rnx-ui/tree/master/Confirm)  | 确认弹框 | ✅
-[Dialog](https://github.com/rnxteam/rnx-ui/tree/master/Dialog)        | 对话框 | ✅
-[Drop](https://github.com/rnxteam/rnx-ui/tree/master/Drop)        | 掉落动画组件 | ✅
-[DynamicText](https://github.com/rnxteam/rnx-ui/tree/master/DynamicText) | 文本框（滚动显示过长文字）| ✅
-[HeaderedSheet](https://github.com/rnxteam/rnx-ui/tree/master/HeaderedSheet)        | 有标题栏的底部弹层 | ✅
-[Icon](https://github.com/rnxteam/rnx-ui/tree/master/Icon)  | 字体图标 | 🖌
-[ImgHolder](https://github.com/rnxteam/rnx-ui/tree/master/ImgHolder)  | 带占位的图片 | ✅
+[ActionSheet](https://github.com/rnxteam/rnx-ui/tree/master/ActionSheet)     | ActionSheet with iOS style | ✅
+[AddAndSubtract](https://github.com/rnxteam/rnx-ui/tree/master/AddAndSubtract)      | add button and subtract button with animation | ✅
+[Alert](https://github.com/rnxteam/rnx-ui/tree/master/Alert)      | dialog box for alert | ✅
+[All](https://github.com/rnxteam/rnx-ui/tree/master/All)      | page container with StatusBar | ✅
+[Badge](https://github.com/rnxteam/rnx-ui/tree/master/Badge)      | Badge | ✅
+[Btn](https://github.com/rnxteam/rnx-ui/tree/master/Btn)        | Button | ✅
+[CardView](https://github.com/rnxteam/rnx-ui/tree/master/CardView)        | card-like view with animation | ✅
+[Checkbox](https://github.com/rnxteam/rnx-ui/tree/master/Checkbox)  | Checkbox | 🖌
+[Confirm](https://github.com/rnxteam/rnx-ui/tree/master/Confirm)  | dialog box for confirm | ✅
+[Dialog](https://github.com/rnxteam/rnx-ui/tree/master/Dialog)        | dialog box | ✅
+[Drop](https://github.com/rnxteam/rnx-ui/tree/master/Drop)        | a set of components for dropping animation | ✅
+[DynamicText](https://github.com/rnxteam/rnx-ui/tree/master/DynamicText) | Text with scrolling animation | ✅
+[HeaderedSheet](https://github.com/rnxteam/rnx-ui/tree/master/HeaderedSheet)        | Sheet popping from button with a header | ✅
+[Icon](https://github.com/rnxteam/rnx-ui/tree/master/Icon)  | Icon | 🖌
+[ImgHolder](https://github.com/rnxteam/rnx-ui/tree/master/ImgHolder)  | Image with a placeholder | ✅
 [ImgPicker](https://github.com/rnxteam/rnx-ui/tree/master/ImgPicker)  | 图片选择组件 | ✅
 [ImgRollView](https://github.com/rnxteam/rnx-ui/tree/master/ImgRollView)  | 图片选择组件 | ✅
 [KeyboardAdaptiveView](https://github.com/rnxteam/rnx-ui/tree/master/KeyboardAdaptiveView)        | 适应键盘的容器 | ✅
