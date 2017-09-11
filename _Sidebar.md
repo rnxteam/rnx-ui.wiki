@@ -6,6 +6,7 @@
 ## Components
 
 - [[ActionSheet]]
+- [[CardView]]
 
 ## Translations
 
