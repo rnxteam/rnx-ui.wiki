@@ -11,3 +11,7 @@
 ## Translations
 
 - [[CN]]
+
+## Prompt
+
+- [[Upgrade rnx-ui to v0.18.0]]
