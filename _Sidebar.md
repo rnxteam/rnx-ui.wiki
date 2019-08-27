@@ -14,4 +14,4 @@
 
 ## Prompt
 
-- [[Upgrade rnx-ui to v0.18.0]]
+- [[Upgrade RNX UI to v0.18.0: PropTypes]]
