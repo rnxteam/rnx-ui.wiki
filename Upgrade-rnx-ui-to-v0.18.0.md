@@ -7,6 +7,6 @@ Calling PropTypes validators directly is not supported by the `prop-types` packa
 Use PropTypes.checkPropTypes() to call them.
 ```
 
-I find no easy way to solve this problem but use `prop-types` too!
+I find no easy way to solve this problem but only use `prop-types`.
 
 This is the time. :smirk:
