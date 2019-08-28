@@ -2,7 +2,7 @@ RN 中 `Touchable*` 组件内部元素的触摸事件会被 `Touchable*` 组件�
 
 ## 解决
 
-这个问题最初是同事在 [rnx-ui/Overlay](https://github.com/rnxteam/rnx-ui/blob/master/Overlay/README.md) 组件的使用过程中发现的。下面就结合 `Overlay` 组件介绍下该问题的3个解法。
+这个问题最初是同事在 [rnx-ui/Overlay](https://github.com/rnxteam/rnx-ui/blob/master/Overlay/README.md) 组件的使用过程中发现的（已在 `rnx-ui@0.19.3` 版本中修复）。下面就结合 `Overlay` 组件介绍下该问题的3个解法。
 
 最初 `Overlay` 组件结构如下：
 
@@ -44,7 +44,9 @@ RN 中 `Touchable*` 组件内部元素的触摸事件会被 `Touchable*` 组件�
 
 设置 `pointerEvents` 的值为 `box-none`，让 `View` 无法接受触摸事件，但是它的子元素可以。这样就避免了 `ScrollView` 内部触摸事件被外层捕获导致卡顿。
 
-**缺点：**作为 `Overlay` 组件的话，就无法实现“点击遮罩消失”这类功能了。
+#### 缺点
+
+作为 `Overlay` 组件的话，就无法实现“点击遮罩消失”这类功能了。
 
 ### 解法2：阻止 ScrollView 内部事件冒泡到外层
 
@@ -62,7 +64,9 @@ RN 中 `Touchable*` 组件内部元素的触摸事件会被 `Touchable*` 组件�
 </TouchableWithoutFeedback>
 ```
 
-**缺点：**需要业务特别处理
+#### 缺点
+
+需要业务特别处理
 
 ### 解法3：改变层级关系
 
@@ -77,10 +81,10 @@ RN 中 `Touchable*` 组件内部元素的触摸事件会被 `Touchable*` 组件�
 </View>
 ```
 
-**缺点：**无。本该如此。
+#### 缺点
+
+无。本该如此。
 
 ## 总结
 
 归根结底，还是一个设计问题。
-
-PS：该问题已在 `rnx-ui@0.19.3` 版本中修复。
